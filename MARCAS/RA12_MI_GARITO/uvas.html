@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uvas y Cotillón en Madrid - El Último Destello del Año</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #080808;
+      color: #f8f9fa;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    h1, h2, h3, h4, .navbar-brand, .card-title-gold {
+      font-family: 'Playfair Display', serif;
+    }
+
+    .navbar {
+      background: rgba(8, 8, 8, 0.95) !important;
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+    }
+
+    .text-gold {
+      color: #d4af37 !important;
+    }
+
+    .border-gold {
+      border-color: rgba(212, 175, 55, 0.35) !important;
+    }
+
+    /* Tarjetas oscuras */
+    .luxury-card {
+      background: #101010;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      border-radius: 10px;
+      padding: 25px;
+      height: 100%;
+      transition: 0.3s;
+    }
+
+    .luxury-card:hover {
+      border-color: #d4af37;
+      transform: translateY(-4px);
+    }
+
+    .icon-box {
+      width: 55px;
+      height: 55px;
+      border-radius: 50%;
+      background: rgba(212, 175, 55, 0.1);
+      border: 1px solid rgba(212, 175, 55, 0.4);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+      color: #d4af37;
+      margin-bottom: 15px;
+    }
+
+    /* List Group personalizado */
+    .list-group-dark .list-group-item {
+      background-color: #101010;
+      color: #e0e0e0;
+      border-color: rgba(255, 255, 255, 0.08);
+      padding: 15px 20px;
+    }
+
+    /* Tabla personalizada */
+    .table-dark-gold {
+      --bs-table-bg: #101010;
+      --bs-table-border-color: rgba(212, 175, 55, 0.2);
+      --bs-table-color: #f8f9fa;
+    }
+
+    .table-dark-gold thead th {
+      color: #d4af37;
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      border-bottom: 2px solid #d4af37;
+    }
+
+    /* Botones */
+    .btn-gold {
+      background-color: #d4af37;
+      color: #080808;
+      font-weight: 600;
+      border: 1px solid #d4af37;
+      transition: 0.3s;
+    }
+
+    .btn-gold:hover {
+      background-color: #b5952f;
+      border-color: #b5952f;
+      color: #080808;
+    }
+
+    footer {
+      border-top: 1px solid rgba(212, 175, 55, 0.2);
+    }
+  </style>
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- Navegación -->
+  <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+    <div class="container">
+      <a class="navbar-brand fs-3 fw-bold text-gold" href="Principal.html">
+        ✨El Último Destello del Año✨
+      </a>
+
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto text-center gap-2">
+          <li class="nav-item">
+            <a class="nav-link text-white-50" href="Principal.html">
+              <i class="bi bi-house-door"></i> Inicio
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white-50" href="menu.html">
+              <i class="bi bi-journal-richtext"></i> Menú
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active text-gold" href="uvas.html">
+              <i class="bi bi-gift"></i> Uvas y Cotillón
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white-50" href="programa.html">
+              <i class="bi bi-calendar-clock"></i> Programa
+            </a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white-50" href="entradas.html">
+              <i class="bi bi-ticket-perforated"></i> Entradas
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Contenido Principal -->
+  <main class="container my-5 flex-grow-1">
+
+    <!-- Cabecera -->
+    <header class="text-center mb-5">
+      <span class="badge border border-gold text-gold px-3 py-2 mb-3">
+        <i class="bi bi-geo-alt-fill me-1"></i> DIRECTO DESDE LA PUERTA DEL SOL, MADRID
+      </span>
+      <h1 class="display-5 text-gold fw-bold">UVAS DE LA SUERTE Y COTILLÓN</h1>
+      <p class="text-white-50 small mx-auto" style="max-width: 650px;">
+        Vive la magia de las doce campanadas madrileñas en pantalla gigante 4K, acompañadas de nuestra selección de uvas del Vinalopó y una bolsa de cotillón de edición limitada.
+      </p>
+    </header>
+
+    <!-- Sección 1: Contenido del Pack de Medianoche (Grid + Cards) -->
+    <section class="row g-4 mb-5">
+
+      <!-- Card 1: Las 12 Uvas -->
+      <div class="col-md-4">
+        <div class="luxury-card">
+          <div class="icon-box">
+            <i class="bi bi-stars"></i>
+          </div>
+          <h2 class="card-title-gold h4 text-gold">Las 12 Uvas de Madrid</h2>
+          <p class="text-white-50 small">
+            Servidas a las 23:45h en copa de cristal individual. Uva blanca embolsada del Vinalopó, pelada y sin pepitas para que no pierdas el ritmo de ninguna campanada.
+          </p>
+          <span class="badge bg-dark border border-gold text-gold">Incluye opción sin gluten / chuches</span>
+        </div>
+      </div>
+
+      <!-- Card 2: Conexión Puerta del Sol -->
+      <div class="col-md-4">
+        <div class="luxury-card">
+          <div class="icon-box">
+            <i class="bi bi-clock-history"></i>
+          </div>
+          <h2 class="card-title-gold h4 text-gold">Reloj de la Puerta del Sol</h2>
+          <p class="text-white-50 small">
+            Retransmisión en directo con sonido envolvente desde la Real Casa de Correos de Madrid. Guiaremos el carillón y los cuatro cuartos para que nadie se confunda.
+          </p>
+          <span class="badge bg-dark border border-gold text-gold">Pantalla LED Gigante</span>
+        </div>
+      </div>
+
+      <!-- Card 3: Bolsa de Cotillón Deluxe -->
+      <div class="col-md-4">
+        <div class="luxury-card">
+          <div class="icon-box">
+            <i class="bi bi-gift-fill"></i>
+          </div>
+          <h2 class="card-title-gold h4 text-gold">Cotillón Edición Oro</h2>
+          <p class="text-white-50 small">
+            Cada asistente recibe su bolsa personalizada con antifaces , serpentinas, matasuegras dorados, sombreros de copa y pulseras luminosas LED.
+          </p>
+          <span class="badge bg-dark border border-gold text-gold">Entrega en acceso</span>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Sección 2: Guía de las Campanadas (Tabla) y Contenido de la Bolsa (List Group) -->
+    <section class="row g-4 align-items-stretch mb-5">
+<!-- Footer -->
+<footer class="text-center py-3 mt-auto">
+
+<p class="mb-0 text-white-50 small">
+&copy; 2026  El Último Destello del Año.
+Módulo Lenguajes de Marcas (ASIR).
+
+</p>
+
+</footer>
+
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
+        
+        
+                
+                 
