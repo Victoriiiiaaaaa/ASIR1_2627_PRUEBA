@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menú - El Último Destello del Año</title>
+
+<!-- Bootstrap -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<!-- Bootstrap Icons -->
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+body {
+background-color: #080808;
+color: #f8f9fa;
+font-family: 'Poppins', sans-serif;
+}
+
+h1, h2, .navbar-brand, .menu-title {
+font-family: 'Playfair Display', serif;
+}
+
+.navbar {
+background: rgba(8, 8, 8, 0.95) !important;
+backdrop-filter: blur(8px);
+border-bottom: 1px solid rgba(212,175,55,0.2);
+}
+
+.text-gold {
+color: #d4af37 !important;
+}
+
+/* Pestañas */
+.nav-tabs {
+border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.nav-link {
+color: #a0a0a0;
+border: none !important;
+font-weight: 500;
+font-size: 1.1rem;
+}
+
+.nav-link:hover {
+color: #d4af37;
+}
+
+.nav-link.active {
+background-color: transparent !important;
+color: #d4af37 !important;
+border-bottom: 2px solid #d4af37 !important;
+}
+
+/* Imágenes completas */
+.menu-img {
+width: 100%;
+height: 230px;
+object-fit: contain;
+object-position: center;
+background-color: #111;
+border-radius: 8px;
+border: 1px solid rgba(212,175,55,0.2);
+margin-bottom: 15px;
+display: block;
+}
+
+/* Tarjetas */
+.menu-card {
+background: #101010;
+border: 1px solid rgba(255,255,255,0.08);
+border-radius: 10px;
+padding: 15px;
+height: 100%;
+transition: 0.3s;
+}
+
+.menu-card:hover {
+border-color: #d4af37;
+transform: translateY(-4px);
+}
+
+.menu-header {
+display: flex;
+align-items: baseline;
+justify-content: space-between;
+}
+
+.menu-title {
+font-size: 1.15rem;
+font-weight: 600;
+margin-bottom: 0;
+}
+
+.menu-dots {
+flex-grow: 1;
+border-bottom: 1px dashed rgba(255,255,255,0.2);
+margin: 0 8px;
+}
+
+.menu-price {
+font-weight: 500;
+color: #d4af37;
+}
+
+.menu-desc {
+color: #999;
+font-size: 0.85rem;
+margin-top: 8px;
+font-weight: 300;
+}
+
+footer {
+border-top: 1px solid rgba(212,175,55,0.2);
+}
+
+@media (max-width: 576px) {
+.menu-img {
+height: 210px;
+}
+
+.menu-title {
+font-size: 1rem;
+}
+}
+</style>
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+<!-- Navegación -->
+<nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+<div class="container">
+
+<a class="navbar-brand fs-3 fw-bold text-gold" href="Principal.html">
+✨  El Último Destello del Año
+</a>
+
+<button class="navbar-toggler" type="button"
+data-bs-toggle="collapse" data-bs-target="#navbarNav">
+<span class="navbar-toggler-icon"></span>
+</button>
+
+<div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav ms-auto text-center gap-2">
+
+<li class="nav-item">
+<a class="nav-link text-white-50" href="Principal.html">
+<i class="bi bi-house-door"></i> Inicio
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link active text-gold" href="menu.html">
+<i class="bi bi-journal-richtext"></i> Menú
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link text-white-50" href="uvas.html">
+<i class="bi bi-gift"></i> Uvas y Cotillón
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link text-white-50" href="programa.html">
+<i class="bi bi-calendar-clock"></i> Programa
+</a>
+</li>
+
+<li class="nav-item">
+<a class="nav-link text-white-50" href="entradas.html">
+<i class="bi bi-ticket-perforated"></i> Entradas
+</a>
+</li>
+
+</ul>
+</div>
+</div>
+</nav>
+
+<!-- Contenido -->
+<main class="container my-5 flex-grow-1">
+
+<header class="text-center mb-5">
+<h1 class="display-5 text-gold fw-bold">
+LA CARTA
+</h1>
+
+<p class="text-white-50 small">
+Selección gourmet exclusiva para la noche del 31 de diciembre.
+</p>
+</header>
+
+<!-- Pestañas -->
+<ul class="nav nav-tabs justify-content-center mb-4" role="tablist">
+
+<li class="nav-item">
+<button class="nav-link active"
+data-bs-toggle="tab"
+data-bs-target="#comida"
+type="button">
+<i class="bi bi-egg-fried"></i> Comida
+</button>
+</li>
+
+<li class="nav-item">
+<button class="nav-link"
+data-bs-toggle="tab"
+data-bs-target="#bebida"
+type="button">
+<i class="bi bi-cup-straw"></i> Bebidas
+</button>
+</li>
+
+</ul>
+
+<div class="tab-content">
+
+<!-- COMIDA -->
+<div class="tab-pane fade show active" id="comida">
+
+<div class="row g-4">
+
+<!-- Plato 1 -->
+<div class="col-sm-6 col-md-4">
+<div class="menu-card">
+
+<img src="/imagenes/iberico-bellota.jpg.jpg"
+class="menu-img" alt="Ibérico de Bellota">
+
+<div class="menu-header">
+<span class="menu-title">Ibérico de Bellota</span>
+<span class="menu-dots"></span>
+<span class="menu-price">24€</span>
+</div>
+
+<p class="menu-desc">
+Cortado a cuchillo, acompañado de pan de cristal con tomate de colgar.
+</p>
+
+</div>
+</div>
+
+<!-- Plato 2 -->
+<div class="col-sm-6 col-md-4">
+<div class="menu-card">
+
+<img src="/imagenes/gyozas-langostinos.jpg.jpg"
+class="menu-img" alt="Gyozas de Langostinos">
+
+<div class="menu-header">
+<span class="menu-title">Gyozas de Langostinos</span>
+<span class="menu-dots"></span>
+<span class="menu-price">16€</span>
+</div>
+
+<p class="menu-desc">
+Al vapor con un toque crujiente de plancha y reducción de soja dulce.
+</p>
+
+</div>
+</div>
+
+<!-- Plato 3 -->
+<div class="col-sm-6 col-md-4">
+<div class="menu-card">
+
+<img src="/imagenes/brioche-pulled-pork.jpg.jpg"
+class="menu-img" alt="Brioche Pulled Pork">
+
+<div class="menu-header">
+<span class="menu-title">Brioche Pulled Pork</span>
+<span class="menu-dots"></span>
+<span class="menu-price">13€</span>
+</div>
+
+<p class="menu-desc">
+Pan brioche tierno, carne deshilachada a baja temperatura y encurtidos caseros.
+</p>
+
+</div>
+</div>
+
+</div>
+</div>
+
+<!-- BEBIDAS -->
+<div class="tab-pane fade" id="bebida">
+
+<div class="row g-4">
+
+<!-- Bebida 1 -->
+<div class="col-sm-6 col-md-4">
+<div class="menu-card">
+
+<img src="/imagenes/golden-twilight.jpg.jpg"
+class="menu-img" alt="Golden Twilight">
+
+<div class="menu-header">
+<span class="menu-title">Golden Twilight</span>
+<span class="menu-dots"></span>
+<span class="menu-price">12€</span>
+</div>
+
+<p class="menu-desc">
+Cóctel sin alcohol de fruta de la pasión, vainilla y destellos de oro comestible.
+</p>
+
+</div>
+</div>
+
+<!-- Bebida 2 -->
+<div class="col-sm-6 col-md-4">
+<div class="menu-card">
+
+<img src="/imagenes/gintonic-craft.jpg.jpg"
+class="menu-img" alt="Midnight Mojito">
+
+<div class="menu-header">
+<span class="menu-title">Midnight Mojito</span>
+<span class="menu-dots"></span>
+<span class="menu-price">10€</span>
+</div>
+
+<p class="menu-desc">
+Refresco de lima, menta fresca, azúcar y un toque de jengibre.
+</p>
+
+</div>
+</div>
+
+<!-- Bebida 3 -->
+<div class="col-sm-6 col-md-4">
+<div class="menu-card">
+
+<img src="/imagenes/image_7ae85f8d.jpg"
+class="menu-img" alt="Gintonic Craft">
+
+<div class="menu-header">
+<span class="menu-title">Gintonic Craft</span>
+<span class="menu-dots"></span>
+<span class="menu-price">14€</span>
+</div>
+
+<p class="menu-desc">
+Bebida refrescante de pomelo rosa, enebro aromático y tónica.
+</p>
+
+</div>
+</div>
+
+</div>
+</div>
+
+</div>
+</main>
+
+<!-- Footer -->
+<footer class="bg-dark text-center py-3 mt-auto">
+<p class="mb-0 text-white-50 small">
+&copy; 2026  El Último Destello del Año. Módulo Lenguajes de Marcas (ASIR).
+</p>
+</footer>
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
