@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entradas - El Último Destello del Año</title>
+
+    <!-- Bootstrap 5 CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            background-color: #080808;
+            color: #f8f9fa;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        h1, h2, h3, .navbar-brand, .price {
+            font-family: 'Playfair Display', serif;
+        }
+
+        /* NAVBAR */
+        .navbar {
+            background: rgba(8, 8, 8, 0.95) !important;
+            backdrop-filter: blur(8px);
+            border-bottom: 1px solid rgba(212,175,55,0.2);
+        }
+
+        .text-gold {
+            color: #d4af37 !important;
+        }
+
+        .nav-link {
+            color: #a0a0a0;
+            border: none !important;
+            font-weight: 500;
+            font-size: 1.1rem;
+            transition: 0.3s ease;
+        }
+
+        .nav-link:hover, .nav-link.active {
+            color: #d4af37 !important;
+        }
+
+        /* CABECERA */
+        .header-entradas {
+            text-align: center;
+            padding: 40px 15px 20px;
+        }
+
+        .header-entradas h1 {
+            font-size: 2.5rem;
+            color: #d4af37;
+            font-weight: bold;
+        }
+
+        .gold-line {
+            width: 85px;
+            height: 2px;
+            background: #d4af37;
+            margin: 15px auto;
+            border-radius: 5px;
+        }
+
+        /* TARJETAS DE ENTRADA */
+        .ticket-card {
+            background: #101010;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+            padding: 35px 25px;
+            text-align: center;
+            height: 100%;
+            transition: all 0.3s ease;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .ticket-card:hover {
+            transform: translateY(-4px);
+            border-color: #d4af37;
+        }
+
+        .ticket-card i.main-icon {
+            font-size: 40px;
+            color: #d4af37;
+        }
+
+        .ticket-card h3 {
+            color: #d4af37;
+            margin-top: 15px;
+            font-weight: 600;
+            font-size: 1.30rem;
+        }
+
+        .price {
+            font-size: 2.3rem;
+            font-weight: 700;
+            color: #ffffff;
+            margin: 15px 0;
+        }
+
+        .ticket-card ul {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 25px;
+            line-height: 2.2;
+            color: #ccc;
+            text-align: left;
+            display: inline-block;
+            font-size: 0.9rem;
+            font-weight: 300;
+        }
+
+        .ticket-card ul li i {
+            margin-right: 8px;
+            color: #d4af37;
+        }
+
+        .btn-gold {
+            background: transparent;
+            color: #d4af37;
+            border: 1px solid #d4af37;
+            font-weight: 500;
+            padding: 10px 20px;
+            border-radius: 5px;
+            transition: all 0.3s ease;
+        }
+
+        .btn-gold:hover {
+            background: #d4af37;
+            color: #080808;
+            box-shadow: 0 4px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        /* FORMULARIO */
+        .formulario {
+            background: #101010;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 10px;
+            padding: 40px 30px;
+        }
+
+        .form-label {
+            color: #d4af37;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        .form-control, .form-select {
+            background-color: #161616;
+            border: 1px solid rgba(255,255,255,0.1);
+            border-radius: 6px;
+            padding: 10px 12px;
+            color: #f8f9fa;
+        }
+
+        .form-control:focus, .form-select:focus {
+            border-color: #d4af37;
+            box-shadow: 0 0 0 0.25rem rgba(212, 175, 55, 0.15);
+            background-color: #1c1616;
+            color: #ffffff;
+        }
+
+        /* FOOTER */
+        footer {
+            border-top: 1px solid rgba(212,175,55,0.2);
+        }
+
+        @media(max-width: 576px) {
+            .header-entradas h1 {
+                font-size: 2.2rem;
+            }
+            .formulario {
+                padding: 25px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body class="d-flex flex-column min-vh-100">
+
+    <!-- BARRA DE NAVEGACIÓN -->
+    <nav class="navbar navbar-expand-lg navbar-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fs-3 fw-bold text-gold" href="Principal.html">
+                ✨ El Último Destello del Año
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto text-center gap-2">
+                    <li class="nav-item">
+                        <a class="nav-link text-white-50" href="Principal.html"><i class="bi bi-house-door"></i> Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white-50" href="menu.html"><i class="bi bi-journal-richtext"></i> Menú</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white-50" href="uvas.html"><i class="bi bi-gift"></i> Uvas y Cotillón</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-white-50" href="programa.html"><i class="bi bi-calendar-clock"></i> Programa</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active text-gold" aria-current="page" href="entradas.html"><i class="bi bi-ticket-perforated"></i> Entradas</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="header-entradas">
+        <h1>🎟️ Nuestras Entradas</h1>
+        <div class="gold-line"></div>
+        <p class="text-white-50 small">Elige tu entrada y prepárate para vivir una Nochevieja inolvidable.</p>
+    </header>
+
+    <!-- TIPOS DE ENTRADAS -->
+    <section class="container mb-5">
+        <div class="row g-4 justify-content-center">
+            <!-- ENTRADA GENERAL -->
+            <div class="col-md-4">
+                <div class="ticket-card">
+                    <div>
+                        <i class="bi bi-ticket-perforated main-icon"></i>
+                        <h3>Entrada General</h3>
+                        <div class="price">45 €</div>
+                        <p class="text-muted small">La opción perfecta para disfrutar de nuestra fiesta.</p>
+                        <hr class="border-secondary opacity-25">
+                        <ul>
+                            <li><i class="bi bi-check-circle-fill"></i> Acceso a la fiesta</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Dos consumiciones premium</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Cotillón oficial</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-gold w-100 mt-3">Seleccionar</button>
+                </div>
+            </div>
+
+            <!-- ENTRADA VIP -->
+            <div class="col-md-4">
+                <div class="ticket-card" style="border-color: #d4af37;">
+                    <div>
+                        <i class="bi bi-award main-icon"></i>
+                        <h3>Pase VIP Premium</h3>
+                        <div class="price">85 €</div>
+                        <p class="text-muted small">Disfruta de la máxima comodidad y ventajas exclusivas.</p>
+                        <hr class="border-secondary opacity-25">
+                        <ul>
+                            <li><i class="bi bi-check-circle-fill"></i> Todo lo de la entrada general</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Barra libre toda la noche</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Acceso a zona VIP reservada</li>
+                            <li><i class="bi bi-check-circle-fill"></i> Regalo conmemorativo</li>
+                        </ul>
+                    </div>
+                    <button class="btn btn-gold w-100 mt-3">Seleccionar VIP</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FORMULARIO DE RESERVA -->
+    <section class="container mb-5">
+        <div class="row justify-content-center">
+            <div class="col-md-8">
+                <div class="formulario">
+                    <h2 class="text-gold mb-4 text-center fs-3">Reserva tus Entradas</h2>
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label">Nombre Completo</label>
+                                <input type="text" class="form-control" placeholder="Tu nombre">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Correo Electrónico</label>
+                                <input type="email" class="form-control" placeholder="tu@email.com">
+                            </div>
+<!-- Footer -->
+<footer class="bg-dark text-center py-3 mt-auto">
+<p class="mb-0 text-white-50 small">
+&copy; 2026  El Último Destello del Año. Módulo Lenguajes de Marcas (ASIR).
+</p>
+</footer>
+
+<!-- Bootstrap JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
